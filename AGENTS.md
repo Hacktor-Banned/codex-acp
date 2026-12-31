@@ -1,5 +1,19 @@
 # Repository Guidelines
 
+## Working in the fork
+
+Work in `Hacktor-Banned/codex-acp`. For event changes, trace the event
+from its generated type to the handler and the observable ACP output. Choose
+routine implementation details yourself. Reproduce bugs in the closest
+Vitest case, fix them, and run the applicable checks below. If a live Codex
+run is unavailable, finish offline checks and identify the remaining gap.
+
+Verify the target repository and the release effect of the PR title.
+Only merge, release, or deploy when the current request or existing
+authorization covers that action and target. A successful preflight alone
+does not grant authority. If a remote write has an uncertain outcome, read
+back the state before deciding whether another attempt is safe.
+
 ## Project Structure
 
 - `src/` — ACP server implementation. Entry point: `src/index.ts`.
